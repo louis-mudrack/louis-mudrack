@@ -8,7 +8,7 @@
 
 <p align="center"><img
   src="assets/cover.svg" width="100%" align="top"
-  alt="LOUIS MUDRACK. Chapter 01: The Black Developer. An eclipse closes over a field of swords."></p>
+  alt="LOUIS MUDRACK. Chapter one: The Branded Developer. An eclipse closes over a field of swords."></p>
 
 <p align="center"><img
   src="assets/p1-top.svg" width="100%" align="top"

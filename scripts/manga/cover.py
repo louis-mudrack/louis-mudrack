@@ -86,7 +86,7 @@ def build(out):
     body.append(f'<g filter="url(#rough)">{"".join(sfx)}</g>')
     # --- vertical chapter title, right edge
     t1, a1 = jp('第一話', 58, 1096, 86, vertical=True, fnt=JP2, line=1.08)
-    t2, a2 = jp('黒い開発者', 86, 1096, 300, vertical=True, line=1.05)
+    t2, a2 = jp('烙印の開発者', 80, 1096, 296, vertical=True, line=1.04)
     box = rough_poly([(1052, 70), (1140, 70), (1140, 86 + a1 + 26), (1052, 86 + a1 + 26)], R, 1.5, 14)
     body.append(f'<g filter="url(#fine)"><path class="p" d="{poly_d(box)}"/>{t1.replace("class=\"p\"", "class=\"k\"")}<g class="jit">{t2.replace("<path ", "<path stroke=\"#070707\" stroke-width=\"10\" paint-order=\"stroke\" stroke-linejoin=\"round\" ")}</g></g>')
     # --- TITLE
@@ -108,8 +108,8 @@ def build(out):
     body.append(''.join(tl))
     # --- chapter line
     c1, _ = text('CHAPTER ONE', NARR, 50, 600, 1420, 'middle', tracking=9, extra='stroke="#e6e0cf" stroke-width="1.2"')
-    c2, _ = text('THE BLACK DEVELOPER', NARR, 36, 600, 1460, 'middle', tracking=10, extra='stroke="#e6e0cf" stroke-width=".8"')
-    body.append(f'<g filter="url(#fine)"><path class="k" d="{panel([(330, 1374), (870, 1370), (874, 1476), (326, 1476)], R, 3)}"/>{c1}{c2}</g>')
+    c2, _ = text('THE BRANDED DEVELOPER', NARR, 36, 600, 1460, 'middle', tracking=10, extra='stroke="#e6e0cf" stroke-width=".8"')
+    body.append(f'<g filter="url(#fine)"><path class="k" d="{panel([(214, 1374), (986, 1370), (990, 1476), (210, 1476)], R, 3)}"/>{c1}{c2}</g>')
     # --- embers
     ecss, eel = embers(60, 1140, 800, 1480, 46, R, rise=(350, 1000), size=(2.5, 6))
     body.append(eel)
@@ -122,7 +122,7 @@ def build(out):
         + anim('hit', 60, {0: 'opacity:0;transform:scale(.4)', 3: 'opacity:1;transform:scale(1.25)', 4: 'opacity:1;transform:scale(1)', 58: 'opacity:0;transform:scale(1)'}, extra='transform-box:fill-box;transform-origin:30% 20%')
         + '@keyframes drip{0%,6.6667%{transform:scaleY(.06);animation-timing-function:steps(12)}46.6667%,100%{transform:scaleY(1)}}.drip{animation:drip 9s step-end infinite;transform-box:fill-box;transform-origin:50% 0}')
     defs = tdefs + f'<clipPath id="pc"><rect x="{M}" y="{M}" width="{W-2*M}" height="{H-2*M}"/></clipPath>'
-    write('cover.svg', page(H, R, ''.join(body), css, defs, 'Cover. LOUIS MUDRACK, chapter 01: The Black Developer. An eclipse closes over a field of swords.', top=True, bottom=True), out)
+    write('cover.svg', page(H, R, ''.join(body), css, defs, 'Cover. LOUIS MUDRACK, chapter one: The Branded Developer. An eclipse closes over a field of swords.', top=True, bottom=True), out)
 
 if __name__ == '__main__':
     build(sys.argv[1])
